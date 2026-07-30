@@ -16,7 +16,7 @@ export const courses = [
         desc: "Complete unit-wise detailed notes", 
         icon: "📝", 
         color: "bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
+        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889940/OSY_QUICK_REVISION_NOTES_sudhzm.pdf" 
       },
       { 
         title: "Official Syllabus", 
@@ -44,7 +44,7 @@ export const courses = [
         desc: "Quick formulas and diagrams PDF", 
         icon: "⚡", 
         color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
+        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889938/OS_Unit_1_Last_Minute_Revision_Notes_gvfsk0.pdf" 
       },
       { 
         title: "IMP Questions", 
@@ -72,7 +72,7 @@ export const courses = [
         desc: "Complete unit-wise detailed notes", 
         icon: "📝", 
         color: "bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
+        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889938/Software_engineering_and_Testing_Notes_z84vqt.pdf" 
       },
       { 
         title: "Official Syllabus", 
@@ -100,7 +100,7 @@ export const courses = [
         desc: "Testing strategies & quick notes", 
         icon: "⚡", 
         color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
+        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889939/Software_Engineering_quick_nots_jizwqq.pdf" 
       },
       { 
         title: "IMP Questions", 
@@ -128,7 +128,7 @@ export const courses = [
         desc: "Complete unit-wise detailed notes", 
         icon: "📝", 
         color: "bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
+        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889938/Advanced_Computer_Networking_Notes_sfexbq.pdf" 
       },
       { 
         title: "Official Syllabus", 
@@ -156,7 +156,7 @@ export const courses = [
         desc: "Network topology & protocol cheat sheets", 
         icon: "⚡", 
         color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
+        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889939/acn_quick_revision_notes_gcfgcx.pdf" 
       },
       { 
         title: "IMP Questions", 

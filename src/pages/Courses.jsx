@@ -180,13 +180,13 @@ const Courses = () => {
   });
 
   return (
-    <div className="pt-24 pb-24 min-h-screen bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
+    <div className="animate-page pt-24 pb-24 min-h-screen bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
       <div className="max-w-6xl mx-auto px-6">
 
         {/* Heading */}
         <div className="mb-8">
           <h3 className="text-4xl font-black mb-2 text-slate-900 dark:text-white">
-            Diploma all Resources
+            Explore Diploma Subjects
           </h3>
 
           <p className="text-slate-500 dark:text-slate-400">
@@ -238,7 +238,7 @@ const Courses = () => {
 
         ) : (
 
-          /* Course Cards Grid */
+          /* Subject Cards Grid */
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
             {filteredCourses.map((item) => (

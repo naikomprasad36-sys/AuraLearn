@@ -1,4 +1,5 @@
 {
+  "homepage": "https://naikomprasad36-sys.github.io/AuraLearn/",
   "name": "e-learning",
   "private": true,
   "version": "0.0.0",
@@ -7,14 +8,20 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
     "bootstrap": "^5.3.8",
+    "framer-motion": "^12.43.0",
+    "pdfjs-dist": "^5.4.296",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
+    "react-pdf": "^10.4.1",
     "react-router-dom": "^7.18.1",
+    "react-zoom-pan-pinch": "^4.0.3",
     "tailwindcss": "^4.3.2"
   },
   "devDependencies": {

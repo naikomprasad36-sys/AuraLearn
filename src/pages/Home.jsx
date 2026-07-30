@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 function Home () {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center text-center px-4 pt-20">
+    <div className="animate-page min-h-screen flex flex-col items-center justify-center text-center px-4 pt-20">
       <h2 className="text-5xl md:text-6xl font-black tracking-tight text-slate-900 dark:text-white max-w-4xl leading-[1.15] mb-6 transition-colors duration-500">
         Smart Study with Aura Lern <span className="block mt-2 bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent drop-shadow-sm">Everything You Need to Study, All in One Place</span>
       </h2>

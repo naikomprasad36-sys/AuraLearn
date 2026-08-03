@@ -10,17 +10,27 @@ import CourseDetails from './components/CourseDetails';
 import PdfViewer from "./components/pdfViewer";
 
 function App() {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === null) {
+    return true; // Default Dark
+  }
+
+  return savedTheme === "dark";
+});
   const [showAuth, setShowAuth] = useState(false);
   const [authType, setAuthType] = useState('login');
 
   useEffect(() => {
-    if (isDark) {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
-  }, [isDark]);
+  if (isDark) {
+    document.documentElement.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+  } else {
+    document.documentElement.classList.remove("dark");
+    localStorage.setItem("theme", "light");
+  }
+}, [isDark]);
 
   const openAuth = (type) => {
     setAuthType(type);

@@ -80,8 +80,8 @@ const stats = [
     a: "You can quickly search for your subject or browse semester-wise resources to find the required notes, manuals, question papers, and other study materials."
   },
   {
-    q: "Can I download the study materials?",
-    a: "Yes, most study materials can be viewed online and downloaded for offline study, making it easy to access resources anytime."
+    q: "Why was this platform created?",
+    a: "Aura Lern was created to provide a centralized and organized platform for Diploma and Polytechnic students to access study materials easily, saving time and enhancing exam preparation."
   }
 ];
   const toggleFaq = (index) => {

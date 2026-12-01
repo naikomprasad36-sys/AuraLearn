@@ -216,13 +216,13 @@ export const courses = [
         color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
         pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
       },
-      { 
-        title: "Last Minute Revision", 
-        desc: "Quick formulas and diagrams PDF", 
-        icon: "⚡", 
-        color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889938/OS_Unit_1_Last_Minute_Revision_Notes_gvfsk0.pdf" 
-      },
+      // { 
+      //   title: "Last Minute Revision", 
+      //   desc: "Quick formulas and diagrams PDF", 
+      //   icon: "⚡", 
+      //   color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
+      //   pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889938/OS_Unit_1_Last_Minute_Revision_Notes_gvfsk0.pdf" 
+      // },
       { 
         title: "IMP Questions", 
         desc: "Top 30 exam-oriented questions", 
@@ -278,13 +278,13 @@ export const courses = [
         color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
         pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
       },
-      { 
-        title: "Last Minute Revision", 
-        desc: "Testing strategies & quick notes", 
-        icon: "⚡", 
-        color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889939/Software_Engineering_quick_nots_jizwqq.pdf" 
-      },
+      // { 
+      //   title: "Last Minute Revision", 
+      //   desc: "Testing strategies & quick notes", 
+      //   icon: "⚡", 
+      //   color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
+      //   pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889939/Software_Engineering_quick_nots_jizwqq.pdf" 
+      // },
       { 
         title: "IMP Questions", 
         desc: "Top 30 exam-oriented questions", 
@@ -340,13 +340,13 @@ export const courses = [
         color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
         pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784712801/demo_gq6ym7.pdf" 
       },
-      { 
-        title: "Last Minute Revision", 
-        desc: "Network topology & protocol cheat sheets", 
-        icon: "⚡", 
-        color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-        pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889939/acn_quick_revision_notes_gcfgcx.pdf" 
-      },
+      // { 
+      //   title: "Last Minute Revision", 
+      //   desc: "Network topology & protocol cheat sheets", 
+      //   icon: "⚡", 
+      //   color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
+      //   pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1784889939/acn_quick_revision_notes_gcfgcx.pdf" 
+      // },
       { 
         title: "IMP Questions", 
         desc: "Top 30 exam-oriented questions", 
@@ -403,13 +403,6 @@ export const courses = [
       desc: "Complete solved practical and assignment material",
       icon: "🧪",
       color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
-      pdf: ""
-    },
-    {
-      title: "Last Minute Revision",
-      desc: "Important formulas and quick revision material",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
       pdf: ""
     },
     {
@@ -472,13 +465,6 @@ export const courses = [
       pdf: ""
     },
     {
-      title: "Last Minute Revision",
-      desc: "Quick grammar, vocabulary and communication revision",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-      pdf: ""
-    },
-    {
       title: "IMP Questions",
       desc: "Important exam-oriented English questions",
       icon: "🎯",
@@ -527,13 +513,6 @@ export const courses = [
       desc: "Solved Physics and Chemistry practical material",
       icon: "🧪",
       color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
-      pdf: ""
-    },
-    {
-      title: "Last Minute Revision",
-      desc: "Important formulas, reactions and quick revision notes",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
       pdf: ""
     },
     {
@@ -590,13 +569,6 @@ export const courses = [
       desc: "Complete solved Data Structure practical programs",
       icon: "🧪",
       color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
-      pdf: ""
-    },
-    {
-      title: "Last Minute Revision",
-      desc: "Important algorithms, concepts and quick revision notes",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
       pdf: ""
     },
     {
@@ -657,13 +629,6 @@ export const courses = [
       pdf: ""
     },
     {
-      title: "Last Minute Revision",
-      desc: "SQL commands, normalization and DBMS quick revision",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-      pdf: ""
-    },
-    {
       title: "IMP Questions",
       desc: "Important exam-oriented DBMS questions",
       icon: "🎯",
@@ -718,13 +683,6 @@ export const courses = [
       desc: "Complete solved C++ practical programs",
       icon: "🧪",
       color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
-      pdf: ""
-    },
-    {
-      title: "Last Minute Revision",
-      desc: "Important C++ syntax and OOP concepts for quick revision",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
       pdf: ""
     },
     {
@@ -785,13 +743,6 @@ export const courses = [
       pdf: ""
     },
     {
-      title: "Last Minute Revision",
-      desc: "Important logic gates, circuits and microprocessor concepts",
-      icon: "⚡",
-      color: "bg-rose-100 text-rose-600 dark:bg-rose-900/30 dark:text-rose-400",
-      pdf: ""
-    },
-    {
       title: "IMP Questions",
       desc: "Important exam-oriented DTM questions",
       icon: "🎯",
@@ -800,4 +751,71 @@ export const courses = [
     }
   ]
 },
+
+
+{
+  id: "11",
+  title: "Programming in C",
+  shortName: "PIC",
+  code: "312303",
+  branch: "Information Technology",
+  year: "1st Year",
+  semester: "Semester 2",
+  image: "https://cka.collectiva.in/Content/images/CourseImages/9.png",
+  avatar: "https://ui-avatars.com/api/?name=PIC+Faculty&background=dc2626&color=fff&size=150",
+
+  description: "Learn C programming fundamentals, algorithms, data types, input-output operations, control structures, arrays, strings, structures, user-defined functions, recursion, and pointers to develop problem-solving skills.",
+
+  materials: [
+    {
+      title: "Subject Notes",
+      desc: "Complete unit-wise Programming in C notes as per MSBTE K-Scheme syllabus",
+      icon: "📝",
+      color: "bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400",
+      pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796125895/312303_C_Language_Notes_compressed_1_ue64es.pdf"
+    //[
+    //     { name: "Unit 1: Basics of C Programming", pdf: "" },
+    //     { name: "Unit 2: Control Structures", pdf: "" },
+    //     { name: "Unit 3: Arrays and Structure", pdf: "" },
+    //     { name: "Unit 4: Functions", pdf: "" },
+    //     { name: "Unit 5: Pointers", pdf: "" }
+    //  ]
+    },
+    {
+      title: "Official Syllabus",
+      desc: "Official MSBTE K-Scheme Programming in C syllabus (312303)",
+      icon: "📋",
+      color: "bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400",
+      pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796122524/312303-PROGRAMMING_IN_C_syllabus_tt5vee.pdf"
+    },
+    {
+      title: "Previous Year Question Paper",
+      desc: "Previous MSBTE examination question papers for Programming in C",
+      icon: "📄",
+      color: "bg-amber-100 text-amber-600 dark:bg-amber-900/30 dark:text-amber-400",
+      papers: [
+        { season: "Summer 2026", pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796122524/312303-summer-2026-question-paper_shig6s.pdf" },
+        { season: "Winter 2025", pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796122524/312303-winter-2025-question-paper_vpacmj.pdf" },
+        { season: "Summer 2025", pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796122524/312303-summer-2025-question-paper_p2tpzn.pdf" },
+        { season: "Winter 2024", pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796122524/312303-winter-2024-question-paper_lujjsd.pdf" },
+        { season: "Summer 2024", pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796122524/312303-summer-2024-question-paper_ovrwks.pdf" }
+      ]
+    },
+    // {
+    //   title: "Manual Answers",
+    //   desc: "Solved Programming in C practicals with programs, outputs, and explanations",
+    //   icon: "🧪",
+    //   color: "bg-emerald-100 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400",
+    //   pdf: ""
+    // },
+    {
+      title: "IMP Questions",
+      desc: "Important unit-wise theory questions, programming questions, and exam-oriented answers",
+      icon: "🎯",
+      color: "bg-cyan-100 text-cyan-600 dark:bg-cyan-900/30 dark:text-cyan-400",
+      pdf: "https://res.cloudinary.com/cjbaijfv/image/upload/v1796125369/312303_C_Lang_IMP_Questions_h2dojr.pdf"
+    }
+  ]
+},
+
 ];

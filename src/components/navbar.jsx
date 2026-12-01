@@ -86,39 +86,39 @@ function Navbar({ isDark, setIsDark, openAuth }) {
         {/* Desktop Buttons */}
         <div className="hidden md:flex items-center gap-4">
           <motion.button
-  onClick={() => setIsDark(!isDark)}
-  whileHover={{ scale: 1.08 }}
-  whileTap={{ scale: 0.9 }}
-  className="relative flex h-11 w-11 items-center justify-center rounded-full
+            onClick={() => setIsDark(!isDark)}
+            whileHover={{ scale: 1.08 }}
+            whileTap={{ scale: 0.9 }}
+            className="relative flex h-11 w-11 items-center justify-center rounded-full
              border border-slate-200 dark:border-slate-700
              bg-white/80 dark:bg-slate-900/80
              backdrop-blur-md shadow-md
              transition-colors duration-300"
->
-  <AnimatePresence mode="wait">
-    {isDark ? (
-      <motion.div
-        key="sun"
-        initial={{ rotate: -90, opacity: 0 }}
-        animate={{ rotate: 0, opacity: 1 }}
-        exit={{ rotate: 90, opacity: 0 }}
-        transition={{ duration: 0.2 }}
-      >
-        <Sun className="text-yellow-400" size={20} />
-      </motion.div>
-    ) : (
-      <motion.div
-        key="moon"
-        initial={{ rotate: 90, opacity: 0 }}
-        animate={{ rotate: 0, opacity: 1 }}
-        exit={{ rotate: -90, opacity: 0 }}
-        transition={{ duration: 0.2 }}
-      >
-        <Moon className="text-slate-700 dark:text-slate-200" size={20} />
-      </motion.div>
-    )}
-  </AnimatePresence>
-</motion.button>
+          >
+            <AnimatePresence mode="wait">
+              {isDark ? (
+                <motion.div
+                  key="sun"
+                  initial={{ rotate: -90, opacity: 0 }}
+                  animate={{ rotate: 0, opacity: 1 }}
+                  exit={{ rotate: 90, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                >
+                  <Sun className="text-yellow-400" size={20} />
+                </motion.div>
+              ) : (
+                <motion.div
+                  key="moon"
+                  initial={{ rotate: 90, opacity: 0 }}
+                  animate={{ rotate: 0, opacity: 1 }}
+                  exit={{ rotate: -90, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                >
+                  <Moon className="text-slate-700 dark:text-slate-200" size={20} />
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </motion.button>
           <button
             onClick={() => openAuth('login')}
             className="text-slate-800 dark:text-white font-semibold hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-500"

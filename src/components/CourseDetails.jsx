@@ -48,9 +48,9 @@
 
 //         <button
 //   onClick={() => {
-    
+
 //       navigate("/courses");
-    
+
 //   }}
 //   className="absolute top-24 left-6 md:left-12 bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white px-5 py-2 rounded-full font-bold flex items-center gap-2 transition-all transform hover:-translate-x-1 cursor-pointer"
 // >
@@ -241,7 +241,7 @@ const CourseDetails = () => {
 
   return (
     // Main Page Opening Animation
-    <motion.div 
+    <motion.div
       initial={{ opacity: 0, y: 15 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -15 }}
@@ -252,7 +252,7 @@ const CourseDetails = () => {
       <CourseBanner image={course.image} title={course.title} />
 
       <div className="relative -mt-32 max-w-6xl mx-auto px-6 z-10">
-        
+
         {/* 2. Header Details Card */}
         <motion.div
           initial={{ opacity: 0, y: 25 }}
@@ -294,7 +294,7 @@ const CourseDetails = () => {
 
           {/* Staggered Material Cards Animation */}
           {filteredMaterials && filteredMaterials.length > 0 ? (
-            <motion.div 
+            <motion.div
               variants={containerVariants}
               initial="hidden"
               animate="visible"

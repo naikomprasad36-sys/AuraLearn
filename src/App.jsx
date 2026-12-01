@@ -11,49 +11,49 @@ import PdfViewer from "./components/pdfViewer";
 
 function App() {
   const [isDark, setIsDark] = useState(() => {
-  const savedTheme = localStorage.getItem("theme");
+    const savedTheme = localStorage.getItem("theme");
 
-  if (savedTheme === null) {
-    return true; // Default Dark
-  }
+    if (savedTheme === null) {
+      return true; // Default Dark
+    }
 
-  return savedTheme === "dark";
-});
+    return savedTheme === "dark";
+  });
   const [showAuth, setShowAuth] = useState(false);
   const [authType, setAuthType] = useState('login');
 
   useEffect(() => {
-  if (isDark) {
-    document.documentElement.classList.add("dark");
-    localStorage.setItem("theme", "dark");
-  } else {
-    document.documentElement.classList.remove("dark");
-    localStorage.setItem("theme", "light");
-  }
-}, [isDark]);
+    if (isDark) {
+      document.documentElement.classList.add("dark");
+      localStorage.setItem("theme", "dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+      localStorage.setItem("theme", "light");
+    }
+  }, [isDark]);
 
   const openAuth = (type) => {
     setAuthType(type);
     setShowAuth(true);
   };
-useEffect(() => {
-  console.log("Loader Effect Running");
+  useEffect(() => {
+    console.log("Loader Effect Running");
 
-  const loader = document.getElementById("loader");
+    const loader = document.getElementById("loader");
 
-  if (loader) {
-    loader.style.opacity = "0";
+    if (loader) {
+      loader.style.opacity = "0";
 
-    setTimeout(() => {
-      loader.remove();
-    }, 500);
-  }
-}, []);
+      setTimeout(() => {
+        loader.remove();
+      }, 500);
+    }
+  }, []);
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 transition-colors duration-500">
-      
+
       <Navbar isDark={isDark} setIsDark={setIsDark} openAuth={openAuth} />
-      
+
       {/* Removed key={location.pathname} to prevent full tree remounting */}
       <div>
         <Routes>
